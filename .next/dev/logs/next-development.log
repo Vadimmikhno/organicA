@@ -1,0 +1,14 @@
+{"timestamp":"00:00:00.994","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:01.893","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:07.705","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:29.310","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:54.295","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:03:46.185","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:04:15.766","source":"Server","level":"LOG","message":"✓ Compiled in 455ms"}
+{"timestamp":"00:04:16.236","source":"Browser","level":"WARN","message":"Element not found: .why-grid"}
+{"timestamp":"00:04:18.289","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mElement not found:\\u001b[39m\" \"\\u001b[33m.why-grid\\u001b[39m\" \"\\u001b[2m(file://C:/Users/Killo/Downloads/site (1)\\u001b[22m\""}
+{"timestamp":"00:04:18.290","source":"Browser","level":"WARN","message":"\u001b[33mElement not found:\u001b[39m \"\\u001b[33m.why-grid\\u001b[39m\""}
+{"timestamp":"00:04:19.680","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:04:19.871","source":"Browser","level":"WARN","message":"Element not found: .why-grid"}
+{"timestamp":"00:04:19.875","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mElement not found:\\u001b[39m\" \"\\u001b[33m.why-grid\\u001b[39m\" \"\\u001b[2m(file://C:/Users/Killo/Downloads/site (1)\\u001b[22m\""}
+{"timestamp":"00:04:19.875","source":"Browser","level":"WARN","message":"\u001b[33mElement not found:\u001b[39m \"\\u001b[33m.why-grid\\u001b[39m\""}
